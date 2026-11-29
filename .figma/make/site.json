@@ -1,0 +1,10 @@
+{
+  "description": "Create polished, professional websites tailored to customer details, helping users turn their requirements into an attractive online presence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
